@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./modal.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <div class="background">
+      <header class="hero">
+        <div class="banner">
+          <h1>Modal project</h1>
+          <button class="btn modal-btn">Open modal</button>
+        </div>
+      </header>
+
+      <!-- modal -->
+
+      <div class="modal-overlay">
+        <div class="modal-container">
+          <form>
+            <h1>აირჩიეთ რა სახის სიახლეების გამოწერა გსურთ</h1>
+            <fieldset style="width: 100%">
+              <div
+                style="
+                  display: flex;
+                  justify-content: space-between;
+                  margin-bottom: 30px;
+                "
+              >
+                <div>
+                  <label for="name" style="display: flex">
+                    <div></div>
+                    <div>
+                      ღონისძიებები
+                      <p>
+                        მიმდინარე და დაგეგმილი ღონისძიებების შესახებ ინფორმაციის
+                        დროულად მისაღებად, შეგიძლიათ გამოიწეროთ ღონისძიებები.
+                      </p>
+                    </div>
+                  </label>
+                </div>
+                <input
+                  type="checkbox"
+                  name="name"
+                  id="name"
+                  class="text ui-widget-content ui-corner-all"
+                />
+              </div>
+
+              <div
+                style="
+                  display: flex;
+                  justify-content: space-between;
+                  margin-bottom: 30px;
+                "
+              >
+                <div>
+                  <label for="email" style="display: flex">
+                    <div>
+                      <img
+                        style="width: 140px; height: 80px; margin-right: 20px"
+                        src="./image 50.png"
+                        alt=""
+                      />
+                    </div>
+                    <div>
+                      სიახლეები
+                      <p>
+                        ლორემ იპსუმ უშვებდა ვეუბნებოდი ჩადებული დაუსვეს გაეტანა
+                        ცნობენ ჩვეულებებისა. დაზეპირების ცნობენ ტუქსვაც ჭკუიდან
+                        გასწყდა გადაიღო, ტუქსვაც ჭკუიდან გასწყდა გადაიღო.
+                      </p>
+                    </div>
+                  </label>
+                </div>
+                <input
+                  type="checkbox"
+                  name="email"
+                  id="email"
+                  class="text ui-widget-content ui-corner-all"
+                />
+              </div>
+
+              <div
+                style="
+                  display: flex;
+                  justify-content: space-between;
+                  margin-bottom: 30px;
+                "
+              >
+                <div>
+                  <label for="password" style="display: flex">
+                    <div>
+                      <img
+                        style="width: 140px; height: 80px; margin-right: 20px"
+                        src="./image 50.png"
+                        alt=""
+                      />
+                    </div>
+                    <div>
+                      საერთაშორისო
+                      <p>
+                        ლორემ იპსუმ უშვებდა ვეუბნებოდი ჩადებული დაუსვეს გაეტანა
+                        ცნობენ ჩვეულებებისა. დაზეპირების ცნობენ ტუქსვაც ჭკუიდან
+                        გასწყდა გადაიღო, ტუქსვაც ჭკუიდან გასწყდა გადაიღო.
+                      </p>
+                    </div>
+                  </label>
+                </div>
+                <input
+                  type="checkbox"
+                  name="password"
+                  id="password"
+                  class="text ui-widget-content ui-corner-all"
+                />
+              </div>
+
+              <div
+                style="
+                  display: flex;
+                  justify-content: space-between;
+                  margin-bottom: 30px;
+                "
+              >
+                <div>
+                  <label for="password1" style="display: flex">
+                    <div>
+                      <img
+                        style="width: 140px; height: 80px; margin-right: 20px"
+                        src="./image 50.png"
+                        alt=""
+                      />
+                    </div>
+                    <div>
+                      მუნიციპალური სიახლეები
+                      <p>
+                        ლორემ იპსუმ უშვებდა ვეუბნებოდი ჩადებული დაუსვეს გაეტანა
+                        ცნობენ ჩვეულებებისა. დაზეპირების ცნობენ ტუქსვაც ჭკუიდან
+                        გასწყდა გადაიღო, ტუქსვაც ჭკუიდან გასწყდა გადაიღო.
+                      </p>
+                    </div>
+                  </label>
+                </div>
+                <input
+                  type="checkbox"
+                  name="password1"
+                  id="password1"
+                  class="text ui-widget-content ui-corner-all"
+                />
+              </div>
+              <!-- Allow form submission with keyboard without duplicating the dialog button -->
+              <input
+                type="submit"
+                tabindex="-1"
+                style="position: absolute; top: -1000px"
+              />
+            </fieldset>
+            <div>
+              <img src="./! excl.png" alt="" /> შესავსებია ყველა აუცილებელი
+              ველი, რომელიც მონიშნულია *-ით.
+            </div>
+
+            <div
+              style="
+                padding: 8px 16px;
+                border: 1px solid black;
+                display: flex;
+                justify-content: space-between;
+                margin: 14px 0;
+              "
+            >
+              <input
+                type="text"
+                style="border: none"
+                placeholder="შეიყვანეთ ელ-ფოსტა*"
+              />
+              <button id="create-user">გაგზავნა</button>
+            </div>
+          </form>
+          <button class="close-btn">
+            <i class="fa-solid fa-square-xmark"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script src="./modal.js"></script>
+  </body>
+</html>
